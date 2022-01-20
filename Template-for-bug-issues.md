@@ -10,6 +10,8 @@ _contains a short description of the problem_
 
 _enumerated steps to reproduce the issue_
 
+**Result(s)**
+
 **Visual proof of the result:**
 
 _a picture of the reported bug_
