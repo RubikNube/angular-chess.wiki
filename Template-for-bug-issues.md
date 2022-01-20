@@ -10,7 +10,9 @@ _contains a short description of the problem_
 
 _enumerated steps to reproduce the issue_
 
-**Result(s)**
+**Observed result:**
+
+_the results that are observed_
 
 **Visual proof of the result:**
 
